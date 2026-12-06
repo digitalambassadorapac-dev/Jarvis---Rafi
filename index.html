@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>J.A.R.V.I.S. — Real-Time Voice AI Assistant</title>
+    <meta
+      name="description"
+      content="Real-time voice AI assistant powered by Gemini Live with bidirectional audio streaming, natural barge-in interruption, Google Search grounding, and a reactive 3D audio waveform HUD."
+    />
+    <meta property="og:title" content="J.A.R.V.I.S. — Real-Time Voice AI Assistant" />
+    <meta
+      property="og:description"
+      content="Real-time voice AI assistant powered by Gemini Live with bidirectional audio streaming, natural barge-in interruption, Google Search grounding, and a reactive 3D audio waveform HUD."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Oxanium:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body data-assistant-state="disconnected">
+    <div id="xr-stage" data-testid="xr-stage" aria-hidden="true"></div>
+    <div id="hud-root"></div>
+    <script type="module" src="/src/index.ts"></script>
+  </body>
+</html>

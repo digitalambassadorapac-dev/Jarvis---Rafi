@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S.",
+  "description": "Real-time voice AI assistant powered by Gemini Live with bidirectional audio streaming, natural barge-in interruption, Google Search grounding, and a reactive 3D audio waveform HUD.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
